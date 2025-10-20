@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: Sprint_Docker
+  datasource:
+    username: root
+    password: 1134
+    url: jdbc:mysql://localhost:3306/bd_docker
+  jpa:
+    generate-ddl: true
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+scalar:
+  enable: true
+  url: http://localhost:8080/v3/api-docs
+  path: /scalar
